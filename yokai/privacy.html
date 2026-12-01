@@ -80,6 +80,32 @@ Android의 <strong>자동 백업</strong>이 켜져 있으면 이 저장 내용�
 메뉴 이름은 제조사와 OS 버전에 따라 다를 수 있습니다).
 </p>
 
+<h2>4-1. 앱 설치 성과 측정 (제3자 수집)</h2>
+<p>
+본 앱은 광고를 보고 설치한 분이 얼마나 되는지 재기 위해 Meta Platforms의
+<strong>Facebook SDK</strong>를 사용합니다. 다음 정보가 Meta로 전송됩니다.
+</p>
+<table>
+  <tr><th>항목</th><th>목적</th></tr>
+  <tr><td>광고 식별자 (Android 광고 ID)</td><td>광고를 본 사람과 설치한 사람을 잇기</td></tr>
+  <tr><td>앱 설치 · 실행 기록</td><td>광고 성과 측정</td></tr>
+  <tr><td>기기 정보 (모델, OS 버전, 언어)</td><td>같은 목적</td></tr>
+  <tr><td>앱 내 구매 내역 (상품명, 금액)</td><td>광고 성과 측정</td></tr>
+</table>
+<p>
+구매 내역은 <strong>Facebook SDK가 자동으로</strong> 전송합니다. 카드 번호 등 결제
+수단 정보는 포함되지 않으며, 그것은 5번 항목과 같이 Google만 취급합니다.
+</p>
+<p>
+이 정보는 Meta가 직접 수집하며 개발자는 개별 이용자를 식별할 수 없습니다.
+<strong>광고 시청 여부와 무관하게</strong> 앱을 켜면 전송됩니다.<br>
+<a href="https://www.facebook.com/about/privacy" target="_blank" rel="noopener">Meta 개인정보처리방침</a>
+</p>
+<p>
+4번 항목과 같이, Android 설정에서 광고 식별자를 초기화하거나 삭제하시면
+이 측정에도 쓰이지 않습니다.
+</p>
+
 <h2>5. 결제</h2>
 <p>
 유료 상품 결제는 <strong>Google Play 결제</strong>로만 이루어집니다. 카드 번호 등 결제
@@ -195,6 +221,26 @@ data. Watching ads is optional.<br>
 <p>
 You can reset or delete your advertising identifier in Android settings under
 <code>Privacy ▸ Ads</code>.
+</p>
+
+<h2>4-1. Install measurement (third party)</h2>
+<p>
+The app uses the <strong>Facebook SDK</strong> by Meta Platforms to measure how many
+people install the app after seeing an ad. The advertising identifier (Android
+Advertising ID), app install and launch events, and device information (model, OS
+version, language) are sent to Meta for this purpose. In-app purchase events
+(product name and amount) are also sent automatically by the Facebook SDK; payment
+method details such as card numbers are never included and are handled only by
+Google, as described in section 5.
+</p>
+<p>
+Meta collects this data directly; the developer cannot identify individual users.
+This is sent when the app launches, <strong>whether or not you watch ads</strong>.<br>
+<a href="https://www.facebook.com/about/privacy" target="_blank" rel="noopener">Meta Privacy Policy</a>
+</p>
+<p>
+As in section 4, resetting or deleting your advertising identifier in Android settings
+also stops it being used for this measurement.
 </p>
 
 <h2>5. Payments</h2>
